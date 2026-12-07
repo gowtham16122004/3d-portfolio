@@ -33,7 +33,7 @@ const MaskIcon = ({ src, title }: { src: string; title?: string }) => (
 
 const ProjectsLinks = ({ live, repo }: { live?: string; repo?: string }) => {
   return (
-    <div className="flex flex-col md:flex-row items-center justify-start gap-3 my-3 mb-8">
+    <div className="flex flex-wrap items-center justify-start gap-3 my-3 mb-6 md:mb-8">
       {live && live !== "#" && (
         <Link
           className="font-mono underline flex gap-2"
@@ -41,9 +41,9 @@ const ProjectsLinks = ({ live, repo }: { live?: string; repo?: string }) => {
           target="_new"
           href={live}
         >
-          <Button variant={"default"} size={"sm"}>
+          <Button variant={"default"} size={"sm"} className="min-h-[40px] md:min-h-0 px-4 md:px-3">
             Visit Website
-            <ArrowUpRight className="ml-3 w-5 h-5" />
+            <ArrowUpRight className="ml-2.5 w-4 h-4 md:ml-3 md:w-5 md:h-5" />
           </Button>
         </Link>
       )}
@@ -54,9 +54,9 @@ const ProjectsLinks = ({ live, repo }: { live?: string; repo?: string }) => {
           target="_new"
           href={repo}
         >
-          <Button variant={"default"} size={"sm"}>
+          <Button variant={"default"} size={"sm"} className="min-h-[40px] md:min-h-0 px-4 md:px-3">
             Github
-            <ArrowUpRight className="ml-3 w-5 h-5" />
+            <ArrowUpRight className="ml-2.5 w-4 h-4 md:ml-3 md:w-5 md:h-5" />
           </Button>
         </Link>
       )}
@@ -291,14 +291,8 @@ const projects: Project[] = [
     id: "folio-ai",
     category: "RAG Assistant",
     title: "CiteQuire - Multi-PDF RAG Assistant",
-    // TODO-IMAGE: placeholder image
-    src: `${BASE_PATH}/folio-ai-main.jpg`,
-    // TODO-IMAGE: placeholder images
-    screenshots: [
-      "folio-ai-main.jpg",
-      "folio-ai-detail-1.jpg",
-      "folio-ai-detail-2.jpg",
-    ],
+    src: `${BASE_PATH}/Folio/folio-ai-main.jpg`,
+    screenshots: ["Folio/folio-ai-main.jpg"],
     skills: {
       frontend: [PROJECT_SKILLS.react],
       backend: [
@@ -323,12 +317,7 @@ const projects: Project[] = [
           </TypographyP>
           <ProjectsLinks live={this.live} repo={this.github} />
           <SlideShow
-            images={[
-              // TODO-IMAGE: placeholder detail screenshot 1
-              `${BASE_PATH}/folio-ai-detail-1.jpg`,
-              // TODO-IMAGE: placeholder detail screenshot 2
-              `${BASE_PATH}/folio-ai-detail-2.jpg`,
-            ]}
+            images={[`${BASE_PATH}/Folio/folio-ai-main.jpg`]}
           />
         </div>
       );
@@ -338,14 +327,8 @@ const projects: Project[] = [
     id: "vaani",
     category: "Voice AI Assistant",
     title: "Vaani - Voice-First AI Assistant (Tamil + English)",
-    // TODO-IMAGE: placeholder image
-    src: `${BASE_PATH}/vaani-main.jpg`,
-    // TODO-IMAGE: placeholder images
-    screenshots: [
-      "vaani-main.jpg",
-      "vaani-detail-1.jpg",
-      "vaani-detail-2.jpg",
-    ],
+    src: `${BASE_PATH}/Vaani/vaani-main.jpg`,
+    screenshots: ["Vaani/vaani-main.jpg"],
     skills: {
       frontend: [PROJECT_SKILLS.telegram],
       backend: [
@@ -372,12 +355,7 @@ const projects: Project[] = [
           </TypographyP>
           <ProjectsLinks live={this.live} repo={this.github} />
           <SlideShow
-            images={[
-              // TODO-IMAGE: placeholder detail screenshot 1
-              `${BASE_PATH}/vaani-detail-1.jpg`,
-              // TODO-IMAGE: placeholder detail screenshot 2
-              `${BASE_PATH}/vaani-detail-2.jpg`,
-            ]}
+            images={[`${BASE_PATH}/Vaani/vaani-main.jpg`]}
           />
         </div>
       );
@@ -387,14 +365,8 @@ const projects: Project[] = [
     id: "kairo",
     category: "Productivity App",
     title: "Kairo - Daily Routine & Productivity Tracker",
-    // TODO-IMAGE: placeholder image
-    src: `${BASE_PATH}/kairo-main.jpg`,
-    // TODO-IMAGE: placeholder images
-    screenshots: [
-      "kairo-main.jpg",
-      "kairo-detail-1.jpg",
-      "kairo-detail-2.jpg",
-    ],
+    src: `${BASE_PATH}/Kairo/kairo-main.jpg.png`,
+    screenshots: ["Kairo/kairo-main.jpg.png"],
     skills: {
       // TODO-STACK: stack not provided
       frontend: [PROJECT_SKILLS.todoStack],
@@ -410,12 +382,7 @@ const projects: Project[] = [
           </TypographyP>
           <ProjectsLinks live={this.live} repo={this.github} />
           <SlideShow
-            images={[
-              // TODO-IMAGE: placeholder detail screenshot 1
-              `${BASE_PATH}/kairo-detail-1.jpg`,
-              // TODO-IMAGE: placeholder detail screenshot 2
-              `${BASE_PATH}/kairo-detail-2.jpg`,
-            ]}
+            images={[`${BASE_PATH}/Kairo/kairo-main.jpg.png`]}
           />
         </div>
       );
@@ -475,14 +442,8 @@ const projects: Project[] = [
     id: "kairo-dev-tracker",
     category: "Learning Roadmap",
     title: "Kairo Dev Tracker - Java Full Stack Roadmap",
-    // TODO-IMAGE: placeholder image
-    src: `${BASE_PATH}/kairo-dev-tracker-main.jpg`,
-    // TODO-IMAGE: placeholder images
-    screenshots: [
-      "kairo-dev-tracker-main.jpg",
-      "kairo-dev-tracker-detail-1.jpg",
-      "kairo-dev-tracker-detail-2.jpg",
-    ],
+    src: `${BASE_PATH}/Kairo Dev Tracker/kairo-dev-tracker-main.png`,
+    screenshots: ["Kairo Dev Tracker/kairo-dev-tracker-main.png"],
     skills: {
       // TODO-STACK: stack not provided
       frontend: [PROJECT_SKILLS.todoStack],
@@ -498,12 +459,7 @@ const projects: Project[] = [
           </TypographyP>
           <ProjectsLinks live={this.live} repo={this.github} />
           <SlideShow
-            images={[
-              // TODO-IMAGE: placeholder detail screenshot 1
-              `${BASE_PATH}/kairo-dev-tracker-detail-1.jpg`,
-              // TODO-IMAGE: placeholder detail screenshot 2
-              `${BASE_PATH}/kairo-dev-tracker-detail-2.jpg`,
-            ]}
+            images={[`${BASE_PATH}/Kairo Dev Tracker/kairo-dev-tracker-main.png`]}
           />
         </div>
       );
